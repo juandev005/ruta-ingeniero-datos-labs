@@ -6,10 +6,22 @@ Cada laboratorio es independiente: tiene su propia carpeta, su código y las ins
 ## Laboratorios
 
 | # | Laboratorio | Qué se practica | Tecnologías | Estado |
-|---|-------------|-----------------|-------------|--------|
-| 01 ||| | |
+|---|-------------|-----------------|--------------------------|--------|
+| 01 | `secop-shell-pipeline` | Procesamiento de texto, idempotencia y automatización en shell (Linux y Windows) | **Linux:** Bash, `curl`, `jq`, `awk`, `systemd timers` <br>**Windows:** PowerShell <br>**Datos:** Socrata API v3 (SODA3) | 🚧 En progreso |
 | 02 |  | || |
 
+
+
+
+
+
+
+
+
+
+
+
+**Estados:** 📋 Planeado · 🚧 En progreso · ✅ Completado
 ## Requisitos
 
 - Git
